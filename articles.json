@@ -827,5 +827,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your First $1,000 a Month in Passive Income Costs More Than Money",
+    "slug": "passive-income-1000-month-stack",
+    "meta_description": "A $1,000/month passive income stream needs a plan, not luck. Here's the real math, what I tried, what failed, and a realistic timeline.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Sarah Chen",
+    "image": "https://images.pexels.com/photos/36021672/pexels-photo-36021672.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "fdic.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Schwab Just Killed Trading Commissions, and You're Now the Product",
+    "slug": "zero-commission-trading-2019-what-it-means",
+    "meta_description": "Schwab, TD Ameritrade, E*Trade and Fidelity dropped stock trade fees in October 2019. Here's what free trades mean for your passive income plan.",
+    "date": "October 03, 2019",
+    "date_iso": "2019-10-03",
+    "author": "Tanya Kumar",
+    "image": "https://images.pexels.com/photos/39398847/pexels-photo-39398847.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "robinhood.com",
+      "ici.org",
+      "faculty.haas.berkeley.edu"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
