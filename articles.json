@@ -865,5 +865,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your High-Yield Savings Account's Rate Is the Least Important Number",
+    "slug": "high-yield-savings-rate-least-important",
+    "meta_description": "Before you chase the top APY, check four things that decide whether a high-yield savings account is worth your cash in 2025.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Lucia Mendes",
+    "image": "https://images.pexels.com/photos/6693632/pexels-photo-6693632.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fdic.gov",
+      "federalreserve.gov",
+      "consumerfinance.gov",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
