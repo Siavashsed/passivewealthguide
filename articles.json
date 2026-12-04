@@ -884,5 +884,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Peer-to-Peer Lending Pays Less Than Its Dashboard Says",
+    "slug": "peer-to-peer-lending-real-returns",
+    "meta_description": "Peer-to-peer lending rarely pays the rate on the dashboard. Here's what defaults, fees, cash drag and platform shutdowns do to your real return.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/7821708/pexels-photo-7821708.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sec.gov",
+      "lendingclub.com",
+      "zopa.com"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
