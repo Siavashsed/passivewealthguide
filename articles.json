@@ -919,5 +919,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Brokerage Account Is Leaking Money to the IRS",
+    "slug": "tax-efficient-investing-leaks-money",
+    "meta_description": "Asset location, tax-loss harvesting and the 0% capital gains bracket cut your tax bill without changing what you own. Here's what I actually do.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/7680696/pexels-photo-7680696.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "corporate.vanguard.com"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
