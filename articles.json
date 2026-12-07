@@ -936,5 +936,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Compound Interest Over 30 Years: The Last Decade Does the Heavy Lifting",
+    "slug": "compound-interest-30-years-explained",
+    "meta_description": "Compound interest over 30 years isn't a smooth curve. Here's where the money really shows up, with real numbers, and what a 10-year delay costs you.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/8180138/pexels-photo-8180138.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "investor.gov",
+      "bls.gov",
+      "stern.nyu.edu"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
