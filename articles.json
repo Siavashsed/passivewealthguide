@@ -971,5 +971,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Why Dividend Growth Quietly Beats High Yield in My Portfolio",
+    "slug": "dividend-growth-vs-high-yield-stocks",
+    "meta_description": "Dividend growth investing vs high-yield dividend stocks: which builds more wealth? Real numbers, a yield trap I fell into, and a simple split to use.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Sarah Chen",
+    "image": "https://images.pexels.com/photos/1462646/pexels-photo-1462646.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "hartfordfunds.com",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "I Bonds Hit 7.12% and Your Savings Account Just Looked Silly",
+    "slug": "i-bonds-7-12-percent-2021",
+    "meta_description": "I Bonds now pay 7.12% for new buyers through April 2022. Here's how the rate works, what went wrong at launch, and who should buy before the limit.",
+    "date": "September 21, 2021",
+    "date_iso": "2021-09-21",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/259209/pexels-photo-259209.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bls.gov",
+      "fdic.gov",
+      "treasurydirect.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
