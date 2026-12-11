@@ -1026,5 +1026,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Covered Call ETFs Pay Fat Yields, But Your Share Price Pays the Bill",
+    "slug": "covered-call-etfs-high-yield-or-trap",
+    "meta_description": "Covered call ETFs can pay 10% or more, but the price you give up is real. Here's what I learned owning them, and who they actually suit.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/8123845/pexels-photo-8123845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cboe.com",
+      "globalxetfs.com",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
