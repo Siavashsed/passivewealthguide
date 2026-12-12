@@ -1044,5 +1044,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Why I Park My Cash in Treasury Bills and I-Bonds",
+    "slug": "treasury-bills-i-bonds-passive-income",
+    "meta_description": "Treasury bills and I-bonds can pay you with almost no effort. Here's what each really earns, the catches, and how I'd split my money between them.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/38700436/pexels-photo-38700436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "treasurydirect.gov",
+      "fdic.gov"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
