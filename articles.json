@@ -1061,5 +1061,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $100 Monthly Investment Beats Waiting Until You Have More",
+    "slug": "start-investing-100-a-month",
+    "meta_description": "Investing with $100 a month works if you pick one account, one low-cost fund, and automate it. Here's the setup I'd use and the mistakes to skip.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/30991552/pexels-photo-30991552.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "federalreserve.gov",
+      "irs.gov",
+      "spglobal.com"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
