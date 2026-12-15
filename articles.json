@@ -1079,5 +1079,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Treasury Bills and I Bonds Beat My Savings Account Twice",
+    "slug": "treasury-bills-i-bonds-safe-income",
+    "meta_description": "Treasury bills and I bonds can pay more than a bank account with almost no risk. Here's how I split cash between them and where each one falls short.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/40222101/pexels-photo-40222101.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "treasurydirect.gov",
+      "fdic.gov"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
