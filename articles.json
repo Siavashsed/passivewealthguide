@@ -1096,5 +1096,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Books Beat Music and Stock Photos for Royalty Income",
+    "slug": "royalty-income-books-music-photos",
+    "meta_description": "Royalty income from books, music, and stock photos: what actually pays, what pays pennies, and where I'd put your first 40 hours.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/4012966/pexels-photo-4012966.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "kdp.amazon.com",
+      "authorsguild.org",
+      "loudandclear.byspotify.com",
+      "shutterstock.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 18% Yield That Vanished in 2022 and What It Taught Us",
+    "slug": "crypto-yield-collapse-2022-lessons",
+    "meta_description": "Celsius, Terra and BlockFi sold double-digit crypto yield as passive income in 2022. Here's what broke, who got hurt, and how to spot the next one.",
+    "date": "October 03, 2022",
+    "date_iso": "2022-10-03",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/27087207/pexels-photo-27087207.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "sec.gov",
+      "reuters.com",
+      "fdic.gov",
+      "treasurydirect.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
