@@ -1135,5 +1135,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Royalty Income Pays Most Creators Under $2,000 a Year",
+    "slug": "royalty-income-books-music-courses-earnings",
+    "meta_description": "What royalty income from books, music, and courses really pays creators, with real numbers, honest trade-offs, and a plan that fits a normal schedule.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/8872225/pexels-photo-8872225.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "authorsguild.org",
+      "kdp.amazon.com",
+      "loudandclear.byspotify.com",
+      "udemy.com"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
