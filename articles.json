@@ -1173,5 +1173,46 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Best Passive Income Month Is Lying About Your Freedom",
+    "slug": "track-passive-income-financial-independence",
+    "meta_description": "Track passive income after taxes and costs, average 12 months, and you'll know when financial independence is real. Here's the simple math.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Sarah Chen",
+    "image": "https://images.pexels.com/photos/6248959/pexels-photo-6248959.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "bls.gov",
+      "aaii.com",
+      "morningstar.com"
+    ],
+    "posted_iso": "2026-12-25",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Coinbase Dangled 4% on Your Dollars. The SEC Said No.",
+    "slug": "coinbase-lend-sec-4-percent",
+    "meta_description": "Coinbase Lend promised 4% APY on USDC until the SEC threatened to sue. What happened in September 2021 and what it means for your passive income.",
+    "date": "February 24, 2021",
+    "date_iso": "2021-02-24",
+    "author": "Tanya Kumar",
+    "image": "https://images.pexels.com/photos/6473738/pexels-photo-6473738.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fdic.gov",
+      "coinbase.com",
+      "sec.gov",
+      "njoag.gov",
+      "norc.org",
+      "treasurydirect.gov"
+    ],
+    "posted_iso": "2026-12-25",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
