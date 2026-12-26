@@ -1214,5 +1214,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The $240,000 Rental That Loses $740 While REITs Pay You",
+    "slug": "reits-vs-rental-property-72000-test",
+    "meta_description": "REITs vs rental property with real numbers: cash flow, taxes and risk on the same $72,000, plus which one I'd pick for most people.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/8482895/pexels-photo-8482895.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "freddiemac.com",
+      "nber.org",
+      "irs.gov",
+      "investor.gov",
+      "reit.com"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
