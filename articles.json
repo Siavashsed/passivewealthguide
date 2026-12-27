@@ -1234,5 +1234,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "$1,000 a Month Takes $300,000, Unless You Build Something",
+    "slug": "1000-a-month-two-engine-plan",
+    "meta_description": "Building $1,000/month in passive income from scratch: the real math, a two-part plan, honest timelines and the risks to plan for.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/6192336/pexels-photo-6192336.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "morningstar.com",
+      "investor.gov",
+      "federalreserve.gov",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
