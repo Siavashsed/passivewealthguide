@@ -1253,5 +1253,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Nine in Ten Stock Pickers Lose to a Fund That Doesn't Try",
+    "slug": "nine-in-ten-stock-pickers-lose",
+    "meta_description": "Why index funds beat about 90% of active fund managers over long stretches, what fees cost you, and where active investing still has a case.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Tanya Kumar",
+    "image": "https://images.pexels.com/photos/8428050/pexels-photo-8428050.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "spglobal.com",
+      "morningstar.com",
+      "ici.org",
+      "web.stanford.edu",
+      "investor.gov"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
