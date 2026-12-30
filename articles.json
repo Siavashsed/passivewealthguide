@@ -1292,5 +1292,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your P2P Dashboard Says 11%. Your Bank Account Disagrees.",
+    "slug": "peer-to-peer-lending-platforms-dont-tell",
+    "meta_description": "Peer-to-peer lending returns shrink after defaults, fees, taxes and frozen cash. What to check before you put money in.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Lucia Mendes",
+    "image": "https://images.pexels.com/photos/6963047/pexels-photo-6963047.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "sec.gov",
+      "lendingclub.com",
+      "fca.org.uk"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
