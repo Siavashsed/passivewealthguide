@@ -1311,5 +1311,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "My First Template Earned $48. Plan for Something Like That.",
+    "slug": "digital-products-passive-income-realistic-math",
+    "meta_description": "Passive income with digital products is slow at first. See the real fees, the sales math, and what I'd test before building anything.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Tanya Kumar",
+    "image": "https://images.pexels.com/photos/8217724/pexels-photo-8217724.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "etsy.com",
+      "gumroad.com",
+      "irs.gov",
+      "ftc.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
