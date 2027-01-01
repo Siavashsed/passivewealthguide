@@ -1330,5 +1330,46 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your HSA Cash and 0% Gains Are Costing You Money",
+    "slug": "tax-moves-investors-skip-hsa-gains",
+    "meta_description": "Tax-efficient investing strategies most people ignore: invest your HSA, place funds in the right accounts and use the 0% capital gains rate.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Ryan Mitchell",
+    "image": "https://images.pexels.com/photos/6963045/pexels-photo-6963045.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "devenir.com",
+      "advisors.vanguard.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Meta and Google Now Pay Dividends. Your Income Barely Notices",
+    "slug": "meta-alphabet-first-dividends-2024",
+    "meta_description": "Meta and Alphabet started paying dividends in 2024. Here's what the tiny yields mean for your passive income and why I'm not chasing them.",
+    "date": "November 26, 2024",
+    "date_iso": "2024-11-26",
+    "author": "Tanya Kumar",
+    "image": "https://images.pexels.com/photos/5466808/pexels-photo-5466808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "investor.atmeta.com",
+      "abc.xyz",
+      "multpl.com",
+      "reuters.com",
+      "hartfordfunds.com",
+      "spglobal.com",
+      "irs.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
